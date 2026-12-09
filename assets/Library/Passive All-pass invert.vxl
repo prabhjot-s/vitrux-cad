@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <PART xi="0">
+      <Type>Inductor</Type>
+      <CenX>13</CenX>
+      <CenY>6</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>L</Name>
+        <Value>1.27</Value>
+        <Unit>mH</Unit>
+        <Optimize>False</Optimize>
+        <Expression>500*Z/pi/f</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>DCR</Name>
+        <Value>0.2</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>Wire</Name>
+        <Value>1</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>10</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>16</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="1">
+      <Type>Inductor</Type>
+      <CenX>13</CenX>
+      <CenY>18</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>L</Name>
+        <Value>1.27</Value>
+        <Unit>mH</Unit>
+        <Optimize>False</Optimize>
+        <Expression>500*Z/pi/f</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>DCR</Name>
+        <Value>0.2</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>Wire</Name>
+        <Value>1</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>10</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>16</X>
+        <Y>18</Y>
+      </WIRE>
+    </PART>
+    <PART xi="2">
+      <Type>Capacitor</Type>
+      <CenX>13</CenX>
+      <CenY>10</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>19.9</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>5E5/pi/f/Z</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>10</X>
+        <Y>10</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>16</X>
+        <Y>10</Y>
+      </WIRE>
+    </PART>
+    <PART xi="3">
+      <Type>Capacitor</Type>
+      <CenX>13</CenX>
+      <CenY>14</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>19.9</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>5E5/pi/f/Z</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>10</X>
+        <Y>14</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>16</X>
+        <Y>14</Y>
+      </WIRE>
+    </PART>
+    <PART xi="4">
+      <Type>Wire</Type>
+      <CenX>10</CenX>
+      <CenY>8</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>10</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>10</X>
+        <Y>10</Y>
+      </WIRE>
+    </PART>
+    <PART xi="5">
+      <Type>Wire</Type>
+      <CenX>10</CenX>
+      <CenY>16</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>10</X>
+        <Y>14</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>10</X>
+        <Y>18</Y>
+      </WIRE>
+    </PART>
+    <PART xi="6">
+      <Type>Wire</Type>
+      <CenX>17</CenX>
+      <CenY>14</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>16</X>
+        <Y>10</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>18</X>
+        <Y>14</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>18</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>16</X>
+        <Y>18</Y>
+      </WIRE>
+    </PART>
+    <PART xi="7">
+      <Type>Wire</Type>
+      <CenX>17</CenX>
+      <CenY>10</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>16</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>18</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>18</X>
+        <Y>10</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>16</X>
+        <Y>14</Y>
+      </WIRE>
+    </PART>
+    <PART xi="8">
+      <Type>Ground</Type>
+      <CenX>10</CenX>
+      <CenY>19</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>10</X>
+        <Y>18</Y>
+      </WIRE>
+    </PART>
+  </CROSSOVER>
+  <BLOCK bi="0">
+    <GUID>library</GUID>
+    <Option></Option>
+    <FileName>Passive All-pass invert.vxl</FileName>
+    <ATTRIB ai="0">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>f</Name>
+      <Value>1000</Value>
+      <Min>10</Min>
+      <Max>24000</Max>
+      <Unit>Hz</Unit>
+      <Expression>Frequency with phase shift -90 deg</Expression>
+    </ATTRIB>
+    <ATTRIB ai="1">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>Z</Name>
+      <Value>8</Value>
+      <Min>1</Min>
+      <Max>100</Max>
+      <Unit>Ω</Unit>
+      <Expression>Load impedance</Expression>
+    </ATTRIB>
+  </BLOCK>
+</SPEAKER>

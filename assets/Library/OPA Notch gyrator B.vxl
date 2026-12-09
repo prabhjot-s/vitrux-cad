@@ -1,0 +1,516 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <PART xi="0">
+      <Type>Operational Amplifier</Type>
+      <CenX>14</CenX>
+      <CenY>8</CenY>
+      <Shape></Shape>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <PartID>U1</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>AOL</Name>
+        <Value>120</Value>
+        <Unit>dB</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>GBP</Name>
+        <Value>8</Value>
+        <Unit>MHz</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>11</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>11</X>
+        <Y>10</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>17</X>
+        <Y>8</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>15</X>
+        <Y>9</Y>
+      </WIRE>
+    </PART>
+    <PART xi="1">
+      <Type>Resistor</Type>
+      <CenX>6</CenX>
+      <CenY>6</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <PartID>R1</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>10000</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R1</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>0.25</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>3</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="2">
+      <Type>Operational Amplifier</Type>
+      <CenX>14</CenX>
+      <CenY>30</CenY>
+      <Shape></Shape>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <PartID>U2</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>AOL</Name>
+        <Value>120</Value>
+        <Unit>dB</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>GBP</Name>
+        <Value>8</Value>
+        <Unit>MHz</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>11</X>
+        <Y>28</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>11</X>
+        <Y>32</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>17</X>
+        <Y>30</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>15</X>
+        <Y>31</Y>
+      </WIRE>
+    </PART>
+    <PART xi="3">
+      <Type>Resistor</Type>
+      <CenX>9</CenX>
+      <CenY>13</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <PartID>R2</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>8038</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R2</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>0.25</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>16</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>10</Y>
+      </WIRE>
+    </PART>
+    <PART xi="4">
+      <Type>Capacitor</Type>
+      <CenX>9</CenX>
+      <CenY>19</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <PartID>C1</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>0.0158</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>1E6/L/(2*pi*f)^2</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>22</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>16</Y>
+      </WIRE>
+    </PART>
+    <PART xi="5">
+      <Type>Capacitor</Type>
+      <CenX>9</CenX>
+      <CenY>25</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <PartID>C2</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>0.00538</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>1E6*L/R3/(R4-R3)</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>28</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>22</Y>
+      </WIRE>
+    </PART>
+    <PART xi="6">
+      <Type>Resistor</Type>
+      <CenX>9</CenX>
+      <CenY>31</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <PartID>R3</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>150000</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R4</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>0.25</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>34</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>28</Y>
+      </WIRE>
+    </PART>
+    <PART xi="7">
+      <Type>Ground</Type>
+      <CenX>9</CenX>
+      <CenY>35</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>34</Y>
+      </WIRE>
+    </PART>
+    <PART xi="8">
+      <Type>Wire</Type>
+      <CenX>14</CenX>
+      <CenY>32</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>11</X>
+        <Y>32</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>11</X>
+        <Y>34</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>17</X>
+        <Y>34</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>17</X>
+        <Y>30</Y>
+      </WIRE>
+    </PART>
+    <PART xi="9">
+      <Type>Resistor</Type>
+      <CenX>14</CenX>
+      <CenY>22</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <PartID>R4</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>2010</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R3</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>0.25</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>11</X>
+        <Y>22</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>17</X>
+        <Y>22</Y>
+      </WIRE>
+    </PART>
+    <PART xi="10">
+      <Type>Wire</Type>
+      <CenX>10</CenX>
+      <CenY>28</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>28</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>11</X>
+        <Y>28</Y>
+      </WIRE>
+    </PART>
+    <PART xi="11">
+      <Type>Wire</Type>
+      <CenX>14</CenX>
+      <CenY>10</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>17</X>
+        <Y>8</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>17</X>
+        <Y>12</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>11</X>
+        <Y>12</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>11</X>
+        <Y>10</Y>
+      </WIRE>
+    </PART>
+    <PART xi="12">
+      <Type>Wire</Type>
+      <CenX>10</CenX>
+      <CenY>6</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>11</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="13">
+      <Type>Wire</Type>
+      <CenX>17</CenX>
+      <CenY>26</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>17</X>
+        <Y>30</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>17</X>
+        <Y>22</Y>
+      </WIRE>
+    </PART>
+    <PART xi="14">
+      <Type>Wire</Type>
+      <CenX>10</CenX>
+      <CenY>22</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>11</X>
+        <Y>22</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>22</Y>
+      </WIRE>
+    </PART>
+    <PART xi="15">
+      <Type>Wire</Type>
+      <CenX>9</CenX>
+      <CenY>8</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>10</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+  </CROSSOVER>
+  <BLOCK bi="0">
+    <GUID>library</GUID>
+    <Option></Option>
+    <FileName>OPA Notch gyrator B.vxl</FileName>
+    <ATTRIB ai="0">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>f</Name>
+      <Value>1000</Value>
+      <Min>5</Min>
+      <Max>24000</Max>
+      <Unit>Hz</Unit>
+      <Expression>Frequency</Expression>
+    </ATTRIB>
+    <ATTRIB ai="1">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>Q</Name>
+      <Value>1</Value>
+      <Min>0.2</Min>
+      <Max>20</Max>
+      <Unit></Unit>
+      <Expression>Q factor</Expression>
+    </ATTRIB>
+    <ATTRIB ai="2">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>A</Name>
+      <Value>-6</Value>
+      <Min>-20</Min>
+      <Max>-0.3</Max>
+      <Unit>dB</Unit>
+      <Expression>Gain</Expression>
+    </ATTRIB>
+    <ATTRIB ai="3">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>R1</Name>
+      <Value>10000</Value>
+      <Min>1000</Min>
+      <Max>1000000</Max>
+      <Unit>Ω</Unit>
+      <Expression>Resistance of R1</Expression>
+    </ATTRIB>
+    <ATTRIB ai="4">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>k</Name>
+      <Value>0.501187233627272</Value>
+      <Min>0.1</Min>
+      <Max>0.97</Max>
+      <Unit></Unit>
+      <Expression>10^(A/20)</Expression>
+    </ATTRIB>
+    <ATTRIB ai="5">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>Rs</Name>
+      <Value>10047.6023753724</Value>
+      <Min>0.01</Min>
+      <Max>1000000</Max>
+      <Unit>Ω</Unit>
+      <Expression>R1*k/(1-k)</Expression>
+    </ATTRIB>
+    <ATTRIB ai="6">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>R2</Name>
+      <Value>8038.08190029796</Value>
+      <Min>0.01</Min>
+      <Max>10000000</Max>
+      <Unit>Ω</Unit>
+      <Expression>Rs*0.80</Expression>
+    </ATTRIB>
+    <ATTRIB ai="7">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>R3</Name>
+      <Value>2009.52047507449</Value>
+      <Min>0.01</Min>
+      <Max>10000000</Max>
+      <Unit>Ω</Unit>
+      <Expression>Rs*0.20</Expression>
+    </ATTRIB>
+    <ATTRIB ai="8">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>L</Name>
+      <Value>1.59912558426239</Value>
+      <Min>0.01</Min>
+      <Max>10000000</Max>
+      <Unit>H</Unit>
+      <Expression>Q*Rs/2/pi/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="9">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>R4</Name>
+      <Value>150000</Value>
+      <Min>0.01</Min>
+      <Max>10000000</Max>
+      <Unit>Ω</Unit>
+      <Expression>R1*Q*15</Expression>
+    </ATTRIB>
+  </BLOCK>
+</SPEAKER>

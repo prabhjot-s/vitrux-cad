@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <DSP>Analog</DSP>
+    <SampleRate>96000</SampleRate>
+    <DSPSettings />
+    <DSPTemplate />
+    <PART xi="0">
+      <Type>Resistor</Type>
+      <CenX>18</CenX>
+      <CenY>10</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <PartID>R1</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>900</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R-R2</Expression>
+        <Min>0.01</Min>
+        <Max>10000000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>0.4</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>0.1</Min>
+        <Max>1000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>18</X>
+        <Y>13</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>18</X>
+        <Y>7</Y>
+      </WIRE>
+    </PART>
+    <PART xi="1">
+      <Type>Resistor</Type>
+      <CenX>18</CenX>
+      <CenY>16</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <PartID>R2</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>100</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R2</Expression>
+        <Min>0.01</Min>
+        <Max>10000000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>0.4</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>0.1</Min>
+        <Max>1000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>18</X>
+        <Y>19</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>18</X>
+        <Y>13</Y>
+      </WIRE>
+    </PART>
+    <BLOCK bi="0">
+      <GUID>library</GUID>
+      <Option>LOG</Option>
+      <FileName>Passive Potentiometer.vxl</FileName>
+      <ATTRIB ai="0">
+        <Option />
+        <Ask>True</Ask>
+        <Optimize>False</Optimize>
+        <Name>W</Name>
+        <Value>50</Value>
+        <Min>0</Min>
+        <Max>100</Max>
+        <Unit>%</Unit>
+        <Expression>Wiper position</Expression>
+      </ATTRIB>
+      <ATTRIB ai="1">
+        <Option />
+        <Ask>True</Ask>
+        <Optimize>False</Optimize>
+        <Name>R</Name>
+        <Value>1000</Value>
+        <Min>1</Min>
+        <Max>1000000</Max>
+        <Unit>Ω</Unit>
+        <Expression>Resistance</Expression>
+      </ATTRIB>
+      <ATTRIB ai="2">
+        <Option>LIN</Option>
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>R2</Name>
+        <Value>500</Value>
+        <Min>0.01</Min>
+        <Max>1000000</Max>
+        <Unit>Ω</Unit>
+        <Expression>W/100*R</Expression>
+      </ATTRIB>
+      <ATTRIB ai="3">
+        <Option>LOG</Option>
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>R2</Name>
+        <Value>100</Value>
+        <Min>0.01</Min>
+        <Max>1000000</Max>
+        <Unit>Ω</Unit>
+        <Expression>10^(W/50)/100*R</Expression>
+      </ATTRIB>
+    </BLOCK>
+  </CROSSOVER>
+</SPEAKER>

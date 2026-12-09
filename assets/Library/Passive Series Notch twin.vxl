@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <PART xi="0">
+      <Type>Inductor</Type>
+      <CenX>17</CenX>
+      <CenY>19</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>L</Name>
+        <Value>0.0955</Value>
+        <Unit>mH</Unit>
+        <Optimize>False</Optimize>
+        <Expression>500*Q1*DCR1/pi/f1</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>DCR</Name>
+        <Value>0.3</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>DCR1</Expression>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>Wire</Name>
+        <Value>1</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>17</X>
+        <Y>22</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>17</X>
+        <Y>16</Y>
+      </WIRE>
+    </PART>
+    <PART xi="1">
+      <Type>Capacitor</Type>
+      <CenX>17</CenX>
+      <CenY>25</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>10.6</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>5E5/Q1/DCR1/pi/f1</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>17</X>
+        <Y>28</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>17</X>
+        <Y>22</Y>
+      </WIRE>
+    </PART>
+    <PART xi="2">
+      <Type>Ground</Type>
+      <CenX>17</CenX>
+      <CenY>29</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>17</X>
+        <Y>28</Y>
+      </WIRE>
+    </PART>
+    <PART xi="3">
+      <Type>Inductor</Type>
+      <CenX>23</CenX>
+      <CenY>19</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>L</Name>
+        <Value>0.0477</Value>
+        <Unit>mH</Unit>
+        <Optimize>False</Optimize>
+        <Expression>500*Q2*DCR2/pi/f2</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>DCR</Name>
+        <Value>0.3</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>DCR2</Expression>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>Wire</Name>
+        <Value>1</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>23</X>
+        <Y>22</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>23</X>
+        <Y>16</Y>
+      </WIRE>
+    </PART>
+    <PART xi="4">
+      <Type>Capacitor</Type>
+      <CenX>23</CenX>
+      <CenY>25</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>5.31</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>5E5/Q2/DCR2/pi/f2</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>23</X>
+        <Y>28</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>23</X>
+        <Y>22</Y>
+      </WIRE>
+    </PART>
+    <PART xi="5">
+      <Type>Ground</Type>
+      <CenX>23</CenX>
+      <CenY>29</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>23</X>
+        <Y>28</Y>
+      </WIRE>
+    </PART>
+    <PART xi="6">
+      <Type>Resistor</Type>
+      <CenX>20</CenX>
+      <CenY>22</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>47</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>5</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>17</X>
+        <Y>22</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>23</X>
+        <Y>22</Y>
+      </WIRE>
+    </PART>
+    <PART xi="7">
+      <Type>Wire</Type>
+      <CenX>20</CenX>
+      <CenY>16</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>17</X>
+        <Y>16</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>23</X>
+        <Y>16</Y>
+      </WIRE>
+    </PART>
+  </CROSSOVER>
+  <BLOCK bi="0">
+    <GUID>library</GUID>
+    <Option></Option>
+    <FileName>Passive Series Notch twin.vxl</FileName>
+    <ATTRIB ai="0">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>f1</Name>
+      <Value>5000</Value>
+      <Min>10</Min>
+      <Max>24000</Max>
+      <Unit>Hz</Unit>
+      <Expression>Frequency 1</Expression>
+    </ATTRIB>
+    <ATTRIB ai="1">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>Q1</Name>
+      <Value>10</Value>
+      <Min>0.2</Min>
+      <Max>20</Max>
+      <Unit></Unit>
+      <Expression>Q factor 1</Expression>
+    </ATTRIB>
+    <ATTRIB ai="2">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>DCR1</Name>
+      <Value>0.3</Value>
+      <Min>0.1</Min>
+      <Max>10</Max>
+      <Unit>Ω</Unit>
+      <Expression>Voice coil resistance 1</Expression>
+    </ATTRIB>
+    <ATTRIB ai="3">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>f2</Name>
+      <Value>10000</Value>
+      <Min>10</Min>
+      <Max>24000</Max>
+      <Unit>Hz</Unit>
+      <Expression>Frequency 2</Expression>
+    </ATTRIB>
+    <ATTRIB ai="4">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>Q2</Name>
+      <Value>10</Value>
+      <Min>0.2</Min>
+      <Max>20</Max>
+      <Unit></Unit>
+      <Expression>Q factor 2</Expression>
+    </ATTRIB>
+    <ATTRIB ai="5">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>DCR2</Name>
+      <Value>0.3</Value>
+      <Min>0.1</Min>
+      <Max>10</Max>
+      <Unit>Ω</Unit>
+      <Expression>Voice coil resistance 2</Expression>
+    </ATTRIB>
+    <ATTRIB ai="6">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>R</Name>
+      <Value>47</Value>
+      <Min>1</Min>
+      <Max>1000000</Max>
+      <Unit>Ω</Unit>
+      <Expression>Bridge resistance</Expression>
+    </ATTRIB>
+  </BLOCK>
+</SPEAKER>

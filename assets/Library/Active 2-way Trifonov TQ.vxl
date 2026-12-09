@@ -1,0 +1,548 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <DSP>Analog</DSP>
+    <SampleRate>96000</SampleRate>
+    <DSPSettings />
+    <DSPTemplate />
+    <PART xi="0">
+      <Type>Driver</Type>
+      <CenX>33</CenX>
+      <CenY>9</CenY>
+      <Model>Driver #1</Model>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Muted>False</Muted>
+      <Hidden>False</Hidden>
+      <Inverted>False</Inverted>
+      <PartID>D1</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>X</Name>
+        <Value>0</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-2000</Min>
+        <Max>2000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Y</Name>
+        <Value>0</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-5000</Min>
+        <Max>5000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>Z</Name>
+        <Value>0</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-2000</Min>
+        <Max>2000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="3">
+        <Name>R</Name>
+        <Value>0</Value>
+        <Unit>deg</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-180</Min>
+        <Max>180</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="4">
+        <Name>T</Name>
+        <Value>0</Value>
+        <Unit>deg</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-180</Min>
+        <Max>180</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>32</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>32</X>
+        <Y>12</Y>
+      </WIRE>
+    </PART>
+    <PART xi="1">
+      <Type>Ground</Type>
+      <CenX>32</CenX>
+      <CenY>13</CenY>
+      <Open>False</Open>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>32</X>
+        <Y>12</Y>
+      </WIRE>
+    </PART>
+    <PART xi="2">
+      <Type>Active Low pass</Type>
+      <CenX>15</CenX>
+      <CenY>7</CenY>
+      <Shape>2nd order</Shape>
+      <Order>2</Order>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <PartID>U1</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>f</Name>
+        <Value>1588</Value>
+        <Unit>Hz</Unit>
+        <Optimize>False</Optimize>
+        <Expression>f1</Expression>
+        <Min>5</Min>
+        <Max>40000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Q</Name>
+        <Value>1.03</Value>
+        <Unit />
+        <Optimize>False</Optimize>
+        <Expression>Q1</Expression>
+        <Min>0.1</Min>
+        <Max>10</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>12</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>12</X>
+        <Y>8</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>18</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>18</X>
+        <Y>8</Y>
+      </WIRE>
+    </PART>
+    <PART xi="3">
+      <Type>Active Low pass</Type>
+      <CenX>21</CenX>
+      <CenY>7</CenY>
+      <Shape>1st order</Shape>
+      <Order>1</Order>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <PartID>U2</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>f</Name>
+        <Value>2440</Value>
+        <Unit>Hz</Unit>
+        <Optimize>False</Optimize>
+        <Expression>f2</Expression>
+        <Min>5</Min>
+        <Max>40000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>18</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>18</X>
+        <Y>8</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>24</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>24</X>
+        <Y>8</Y>
+      </WIRE>
+    </PART>
+    <PART xi="4">
+      <Type>Wire</Type>
+      <CenX>31</CenX>
+      <CenY>6</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>30</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>32</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="5">
+      <Type>Active High pass</Type>
+      <CenX>21</CenX>
+      <CenY>19</CenY>
+      <Shape>2nd order</Shape>
+      <Order>2</Order>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <PartID>U3</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>f</Name>
+        <Value>2232</Value>
+        <Unit>Hz</Unit>
+        <Optimize>False</Optimize>
+        <Expression>f3</Expression>
+        <Min>5</Min>
+        <Max>40000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Q</Name>
+        <Value>0.639</Value>
+        <Unit />
+        <Optimize>False</Optimize>
+        <Expression>Q3</Expression>
+        <Min>0.1</Min>
+        <Max>10</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>18</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>18</X>
+        <Y>20</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>24</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>24</X>
+        <Y>20</Y>
+      </WIRE>
+    </PART>
+    <PART xi="6">
+      <Type>Driver</Type>
+      <CenX>33</CenX>
+      <CenY>21</CenY>
+      <Model>Driver #1</Model>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Muted>False</Muted>
+      <Hidden>False</Hidden>
+      <Inverted>False</Inverted>
+      <PartID>D2</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>X</Name>
+        <Value>0</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-2000</Min>
+        <Max>2000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Y</Name>
+        <Value>0</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-5000</Min>
+        <Max>5000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>Z</Name>
+        <Value>0</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-2000</Min>
+        <Max>2000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="3">
+        <Name>R</Name>
+        <Value>0</Value>
+        <Unit>deg</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-180</Min>
+        <Max>180</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="4">
+        <Name>T</Name>
+        <Value>0</Value>
+        <Unit>deg</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-180</Min>
+        <Max>180</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>32</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>32</X>
+        <Y>24</Y>
+      </WIRE>
+    </PART>
+    <PART xi="7">
+      <Type>Ground</Type>
+      <CenX>32</CenX>
+      <CenY>25</CenY>
+      <Open>False</Open>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>32</X>
+        <Y>24</Y>
+      </WIRE>
+    </PART>
+    <PART xi="8">
+      <Type>Wire</Type>
+      <CenX>14</CenX>
+      <CenY>12</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>18</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>10</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>10</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="9">
+      <Type>Buffer</Type>
+      <CenX>27</CenX>
+      <CenY>19</CenY>
+      <Shape />
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Inverted>False</Inverted>
+      <PartID>A1</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>A</Name>
+        <Value>0</Value>
+        <Unit>dB</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-100</Min>
+        <Max>100</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>dt</Name>
+        <Value>0</Value>
+        <Unit>us</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-50000</Min>
+        <Max>50000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>24</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>24</X>
+        <Y>20</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>30</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>30</X>
+        <Y>20</Y>
+      </WIRE>
+    </PART>
+    <PART xi="10">
+      <Type>Wire</Type>
+      <CenX>31</CenX>
+      <CenY>18</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>30</X>
+        <Y>18</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>32</X>
+        <Y>18</Y>
+      </WIRE>
+    </PART>
+    <PART xi="11">
+      <Type>Buffer</Type>
+      <CenX>27</CenX>
+      <CenY>7</CenY>
+      <Shape />
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Inverted>False</Inverted>
+      <PartID>A2</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>A</Name>
+        <Value>0</Value>
+        <Unit>dB</Unit>
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-100</Min>
+        <Max>100</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>dt</Name>
+        <Value>-245</Value>
+        <Unit>us</Unit>
+        <Optimize>False</Optimize>
+        <Expression>d</Expression>
+        <Min>-50000</Min>
+        <Max>50000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>24</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>24</X>
+        <Y>8</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>30</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>30</X>
+        <Y>8</Y>
+      </WIRE>
+    </PART>
+    <PART xi="12">
+      <Type>Wire</Type>
+      <CenX>11</CenX>
+      <CenY>6</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>12</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>10</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <BLOCK bi="0">
+      <GUID>library</GUID>
+      <Option />
+      <FileName>Active 2-way Trifonov TQ.vxl</FileName>
+      <ATTRIB ai="0">
+        <Option />
+        <Ask>True</Ask>
+        <Optimize>False</Optimize>
+        <Name>f</Name>
+        <Value>2000</Value>
+        <Min>40</Min>
+        <Max>10000</Max>
+        <Unit>Hz</Unit>
+        <Expression>Crossover frequency</Expression>
+      </ATTRIB>
+      <ATTRIB ai="1">
+        <Option />
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>f1</Name>
+        <Value>1588</Value>
+        <Min>5</Min>
+        <Max>40000</Max>
+        <Unit>Hz</Unit>
+        <Expression>f*0.794</Expression>
+      </ATTRIB>
+      <ATTRIB ai="2">
+        <Option />
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>Q1</Name>
+        <Value>1.03</Value>
+        <Min>0.1</Min>
+        <Max>10</Max>
+        <Unit />
+        <Expression>1.03</Expression>
+      </ATTRIB>
+      <ATTRIB ai="3">
+        <Option />
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>f2</Name>
+        <Value>2440</Value>
+        <Min>5</Min>
+        <Max>40000</Max>
+        <Unit>Hz</Unit>
+        <Expression>f*1.22</Expression>
+      </ATTRIB>
+      <ATTRIB ai="4">
+        <Option />
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>f3</Name>
+        <Value>2232</Value>
+        <Min>5</Min>
+        <Max>40000</Max>
+        <Unit>Hz</Unit>
+        <Expression>f*1.116</Expression>
+      </ATTRIB>
+      <ATTRIB ai="5">
+        <Option />
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>Q3</Name>
+        <Value>0.639</Value>
+        <Min>0.1</Min>
+        <Max>10</Max>
+        <Unit />
+        <Expression>0.639</Expression>
+      </ATTRIB>
+      <ATTRIB ai="6">
+        <Option />
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>d</Name>
+        <Value>-245</Value>
+        <Min>-50000</Min>
+        <Max>50000</Max>
+        <Unit>us</Unit>
+        <Expression>-490000/f</Expression>
+      </ATTRIB>
+    </BLOCK>
+  </CROSSOVER>
+</SPEAKER>

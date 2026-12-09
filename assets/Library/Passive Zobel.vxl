@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <PART xi="0">
+      <Type>Resistor</Type>
+      <CenX>22</CenX>
+      <CenY>26</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>6.88</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>Re*1.25</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>5</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>22</X>
+        <Y>29</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>22</X>
+        <Y>23</Y>
+      </WIRE>
+    </PART>
+    <PART xi="1">
+      <Type>Ground</Type>
+      <CenX>22</CenX>
+      <CenY>30</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>22</X>
+        <Y>29</Y>
+      </WIRE>
+    </PART>
+    <PART xi="2">
+      <Type>Capacitor</Type>
+      <CenX>22</CenX>
+      <CenY>20</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>10.6</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>1E3*Le/(Re*1.25)^2</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>22</X>
+        <Y>23</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>22</X>
+        <Y>17</Y>
+      </WIRE>
+    </PART>
+  </CROSSOVER>
+  <BLOCK bi="0">
+    <GUID>library</GUID>
+    <Option></Option>
+    <FileName>Passive Zobel.vxl</FileName>
+    <ATTRIB ai="0">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>Re</Name>
+      <Value>5.5</Value>
+      <Min>0.1</Min>
+      <Max>100</Max>
+      <Unit>Ω</Unit>
+      <Expression>Voice coil resistance</Expression>
+    </ATTRIB>
+    <ATTRIB ai="1">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>Le</Name>
+      <Value>0.5</Value>
+      <Min>0.01</Min>
+      <Max>100</Max>
+      <Unit>mH</Unit>
+      <Expression>Voice coil inductance</Expression>
+    </ATTRIB>
+  </BLOCK>
+</SPEAKER>

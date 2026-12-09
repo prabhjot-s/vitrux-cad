@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <DSP>Analog</DSP>
+    <SampleRate>96000</SampleRate>
+    <DSPSettings />
+    <DSPTemplate />
+    <PART xi="0">
+      <Type>Biquad</Type>
+      <CenX>17</CenX>
+      <CenY>7</CenY>
+      <Shape />
+      <Order>2</Order>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <PartID>U1</PartID>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>b0</Name>
+        <Value>0.939</Value>
+        <Unit />
+        <Optimize>False</Optimize>
+        <Expression>1/(1+a)</Expression>
+        <Min>-1000000</Min>
+        <Max>1000000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>b1</Name>
+        <Value>-1.86</Value>
+        <Unit />
+        <Optimize>False</Optimize>
+        <Expression>-2*cos(w0)/(1+a)</Expression>
+        <Min>-1000000</Min>
+        <Max>1000000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>b2</Name>
+        <Value>0.939</Value>
+        <Unit />
+        <Optimize>False</Optimize>
+        <Expression>1/(1+a)</Expression>
+        <Min>-1000000</Min>
+        <Max>1000000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="3">
+        <Name>a0</Name>
+        <Value>1</Value>
+        <Unit />
+        <Optimize>False</Optimize>
+        <Expression />
+        <Min>-1000000</Min>
+        <Max>1000000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="4">
+        <Name>a1</Name>
+        <Value>1.86</Value>
+        <Unit />
+        <Optimize>False</Optimize>
+        <Expression>2*cos(w0)/(1+a)</Expression>
+        <Min>-1000000</Min>
+        <Max>1000000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <PARAM pi="5">
+        <Name>a2</Name>
+        <Value>-0.877</Value>
+        <Unit />
+        <Optimize>False</Optimize>
+        <Expression>-(1-a)/(1+a)</Expression>
+        <Min>-1000000</Min>
+        <Max>1000000</Max>
+        <OptiBlock>False</OptiBlock>
+      </PARAM>
+      <WIRE wi="0">
+        <X>14</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>14</X>
+        <Y>8</Y>
+      </WIRE>
+      <WIRE wi="2">
+        <X>20</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="3">
+        <X>20</X>
+        <Y>8</Y>
+      </WIRE>
+    </PART>
+    <BLOCK bi="0">
+      <GUID>library</GUID>
+      <Option />
+      <FileName>Active Biquad Notch.vxl</FileName>
+      <ATTRIB ai="0">
+        <Option />
+        <Ask>True</Ask>
+        <Optimize>False</Optimize>
+        <Name>fs</Name>
+        <Value>48000</Value>
+        <Min>44100</Min>
+        <Max>768000</Max>
+        <Unit>Hz</Unit>
+        <Expression>Sample rate</Expression>
+      </ATTRIB>
+      <ATTRIB ai="1">
+        <Option />
+        <Ask>True</Ask>
+        <Optimize>False</Optimize>
+        <Name>f0</Name>
+        <Value>1000</Value>
+        <Min>10</Min>
+        <Max>40000</Max>
+        <Unit>Hz</Unit>
+        <Expression>Notch frequency</Expression>
+      </ATTRIB>
+      <ATTRIB ai="2">
+        <Option />
+        <Ask>True</Ask>
+        <Optimize>False</Optimize>
+        <Name>Q</Name>
+        <Value>1</Value>
+        <Min>0.1</Min>
+        <Max>10</Max>
+        <Unit />
+        <Expression>Q factor</Expression>
+      </ATTRIB>
+      <ATTRIB ai="3">
+        <Option />
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>w0</Name>
+        <Value>0.130899693899575</Value>
+        <Min>0</Min>
+        <Max>100</Max>
+        <Unit />
+        <Expression>2*pi*f0/fs</Expression>
+      </ATTRIB>
+      <ATTRIB ai="4">
+        <Option />
+        <Ask>False</Ask>
+        <Optimize>False</Optimize>
+        <Name>a</Name>
+        <Value>0.0652630961100258</Value>
+        <Min>-100</Min>
+        <Max>100000</Max>
+        <Unit />
+        <Expression>sin(2*pi*f0/fs)/2/Q</Expression>
+      </ATTRIB>
+    </BLOCK>
+  </CROSSOVER>
+</SPEAKER>

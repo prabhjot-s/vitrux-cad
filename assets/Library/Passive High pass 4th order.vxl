@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <PART xi="0">
+      <Type>Ground</Type>
+      <CenX>9</CenX>
+      <CenY>13</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>12</Y>
+      </WIRE>
+    </PART>
+    <PART xi="1">
+      <Type>Ground</Type>
+      <CenX>15</CenX>
+      <CenY>13</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>15</X>
+        <Y>12</Y>
+      </WIRE>
+    </PART>
+    <PART xi="2">
+      <Type>Capacitor</Type>
+      <CenX>6</CenX>
+      <CenY>6</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>13.2</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>C1</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>3</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="3">
+      <Type>Capacitor</Type>
+      <CenX>12</CenX>
+      <CenY>6</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>C</Name>
+        <Value>32.5</Value>
+        <Unit>uF</Unit>
+        <Optimize>False</Optimize>
+        <Expression>C2</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>ESR</Name>
+        <Value>0.01</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>15</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="4">
+      <Type>Inductor</Type>
+      <CenX>9</CenX>
+      <CenY>9</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>L</Name>
+        <Value>1.3</Value>
+        <Unit>mH</Unit>
+        <Optimize>False</Optimize>
+        <Expression>L1</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>DCR</Name>
+        <Value>0.2</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>Wire</Name>
+        <Value>1</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>9</X>
+        <Y>12</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>9</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="5">
+      <Type>Inductor</Type>
+      <CenX>15</CenX>
+      <CenY>9</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>L</Name>
+        <Value>6.02</Value>
+        <Unit>mH</Unit>
+        <Optimize>False</Optimize>
+        <Expression>L2</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>DCR</Name>
+        <Value>0.2</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <PARAM pi="2">
+        <Name>Wire</Name>
+        <Value>1</Value>
+        <Unit>mm</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>15</X>
+        <Y>12</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>15</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+  </CROSSOVER>
+  <BLOCK bi="0">
+    <GUID>library</GUID>
+    <Option>Bessel</Option>
+    <FileName>Passive High pass 4th order.vxl</FileName>
+    <ATTRIB ai="0">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>f</Name>
+      <Value>1000</Value>
+      <Min>10</Min>
+      <Max>24000</Max>
+      <Unit>Hz</Unit>
+      <Expression>High pass frequency</Expression>
+    </ATTRIB>
+    <ATTRIB ai="1">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>Z</Name>
+      <Value>8</Value>
+      <Min>1</Min>
+      <Max>100</Max>
+      <Unit>Ω</Unit>
+      <Expression>Load impedance</Expression>
+    </ATTRIB>
+    <ATTRIB ai="2">
+      <Option>Bessel</Option>
+      <Ask>False</Ask>
+      <Name>C1</Name>
+      <Value>13.25</Value>
+      <Min>0.0001</Min>
+      <Max>100000</Max>
+      <Unit>uF</Unit>
+      <Expression>106000/Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="3">
+      <Option>Bessel</Option>
+      <Ask>False</Ask>
+      <Name>L1</Name>
+      <Value>1.3016</Value>
+      <Min>0.001</Min>
+      <Max>10000</Max>
+      <Unit>mH</Unit>
+      <Expression>162.7*Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="4">
+      <Option>Bessel</Option>
+      <Ask>False</Ask>
+      <Name>C2</Name>
+      <Value>32.475</Value>
+      <Min>0.0001</Min>
+      <Max>100000</Max>
+      <Unit>uF</Unit>
+      <Expression>259800/Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="5">
+      <Option>Bessel</Option>
+      <Ask>False</Ask>
+      <Name>L2</Name>
+      <Value>6.0232</Value>
+      <Min>0.001</Min>
+      <Max>10000</Max>
+      <Unit>mH</Unit>
+      <Expression>752.9*Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="6">
+      <Option>Butterworth</Option>
+      <Ask>False</Ask>
+      <Name>C1</Name>
+      <Value>13</Value>
+      <Min>0.0001</Min>
+      <Max>100000</Max>
+      <Unit>uF</Unit>
+      <Expression>104000/Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="7">
+      <Option>Butterworth</Option>
+      <Ask>False</Ask>
+      <Name>L1</Name>
+      <Value>0.8072</Value>
+      <Min>0.001</Min>
+      <Max>10000</Max>
+      <Unit>mH</Unit>
+      <Expression>100.9*Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="8">
+      <Option>Butterworth</Option>
+      <Ask>False</Ask>
+      <Name>C2</Name>
+      <Value>18.375</Value>
+      <Min>0.0001</Min>
+      <Max>100000</Max>
+      <Unit>uF</Unit>
+      <Expression>147000/Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="9">
+      <Option>Butterworth</Option>
+      <Ask>False</Ask>
+      <Name>L2</Name>
+      <Value>3.3272</Value>
+      <Min>0.001</Min>
+      <Max>10000</Max>
+      <Unit>mH</Unit>
+      <Expression>415.9*Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="10">
+      <Option>Linkwitz-Riley</Option>
+      <Ask>False</Ask>
+      <Name>C1</Name>
+      <Value>10.55</Value>
+      <Min>0.0001</Min>
+      <Max>100000</Max>
+      <Unit>uF</Unit>
+      <Expression>84400/Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="11">
+      <Option>Linkwitz-Riley</Option>
+      <Ask>False</Ask>
+      <Name>L1</Name>
+      <Value>0.8</Value>
+      <Min>0.001</Min>
+      <Max>10000</Max>
+      <Unit>mH</Unit>
+      <Expression>100.0*Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="12">
+      <Option>Linkwitz-Riley</Option>
+      <Ask>False</Ask>
+      <Name>C2</Name>
+      <Value>21.1</Value>
+      <Min>0.0001</Min>
+      <Max>100000</Max>
+      <Unit>uF</Unit>
+      <Expression>168800/Z/f</Expression>
+    </ATTRIB>
+    <ATTRIB ai="13">
+      <Option>Linkwitz-Riley</Option>
+      <Ask>False</Ask>
+      <Name>L2</Name>
+      <Value>3.6008</Value>
+      <Min>0.001</Min>
+      <Max>10000</Max>
+      <Unit>mH</Unit>
+      <Expression>450.1*Z/f</Expression>
+    </ATTRIB>
+  </BLOCK>
+</SPEAKER>

@@ -1,0 +1,6 @@
+build/
+build-release/
+build-*/
+release/
+.DS_Store
+*.user

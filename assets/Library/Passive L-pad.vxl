@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--VituixCAD CROSSOVER-->
+<!--Version 2-->
+<SPEAKER>
+  <CROSSOVER>
+    <PART xi="0">
+      <Type>Resistor</Type>
+      <CenX>13</CenX>
+      <CenY>6</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>False</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>3.99</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R1</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>5</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>10</X>
+        <Y>6</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>16</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="1">
+      <Type>Resistor</Type>
+      <CenX>16</CenX>
+      <CenY>9</CenY>
+      <Open>False</Open>
+      <Shorted>False</Shorted>
+      <Rotated>True</Rotated>
+      <GUID>library</GUID>
+      <PARAM pi="0">
+        <Name>R</Name>
+        <Value>8.04</Value>
+        <Unit>Ω</Unit>
+        <Optimize>False</Optimize>
+        <Expression>R2</Expression>
+      </PARAM>
+      <PARAM pi="1">
+        <Name>Pow</Name>
+        <Value>5</Value>
+        <Unit>W</Unit>
+        <Optimize>False</Optimize>
+        <Expression></Expression>
+      </PARAM>
+      <WIRE wi="0">
+        <X>16</X>
+        <Y>12</Y>
+      </WIRE>
+      <WIRE wi="1">
+        <X>16</X>
+        <Y>6</Y>
+      </WIRE>
+    </PART>
+    <PART xi="2">
+      <Type>Ground</Type>
+      <CenX>16</CenX>
+      <CenY>13</CenY>
+      <Open>False</Open>
+      <GUID>library</GUID>
+      <WIRE wi="0">
+        <X>16</X>
+        <Y>12</Y>
+      </WIRE>
+    </PART>
+  </CROSSOVER>
+  <BLOCK bi="0">
+    <GUID>library</GUID>
+    <Option></Option>
+    <FileName>Passive L-pad.vxl</FileName>
+    <ATTRIB ai="0">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>A</Name>
+      <Value>-6</Value>
+      <Min>-40</Min>
+      <Max>-0.3</Max>
+      <Unit>dB</Unit>
+      <Expression>Gain</Expression>
+    </ATTRIB>
+    <ATTRIB ai="1">
+      <Option></Option>
+      <Ask>True</Ask>
+      <Name>Z</Name>
+      <Value>8</Value>
+      <Min>1</Min>
+      <Max>100</Max>
+      <Unit>Ω</Unit>
+      <Expression>Load impedance</Expression>
+    </ATTRIB>
+    <ATTRIB ai="2">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>k</Name>
+      <Value>0.501187233627272</Value>
+      <Min>0.01</Min>
+      <Max>0.97</Max>
+      <Unit></Unit>
+      <Expression>10^(A/20)</Expression>
+    </ATTRIB>
+    <ATTRIB ai="3">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>R2</Name>
+      <Value>8.03808190029796</Value>
+      <Min>0.01</Min>
+      <Max>10000000</Max>
+      <Unit>Ω</Unit>
+      <Expression>Z*k/(1-k)</Expression>
+    </ATTRIB>
+    <ATTRIB ai="4">
+      <Option></Option>
+      <Ask>False</Ask>
+      <Name>R1</Name>
+      <Value>3.99050213098182</Value>
+      <Min>0.01</Min>
+      <Max>10000000</Max>
+      <Unit>Ω</Unit>
+      <Expression>Z-R2*Z/(R2+Z)</Expression>
+    </ATTRIB>
+  </BLOCK>
+</SPEAKER>
